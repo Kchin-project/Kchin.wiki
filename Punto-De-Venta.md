@@ -16,5 +16,5 @@ Por defecto la KMS incluye un sistema de punto de venta que cuenta con las sigui
 7. Corte de caja.
 8. Reportes de ventas
 9. Generación de recibos
-10. Eatádisticas
+10. Estádisticas
 11. Noticicaciones y alertas.
