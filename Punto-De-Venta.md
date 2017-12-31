@@ -10,11 +10,12 @@ Por defecto la KMS incluye un sistema de punto de venta que cuenta con las sigui
 1. Inventario de productos.
 2. Catálogo de servicios.
 3. Catálogo de proveedores.
-4. Calendario de pagos.
-5. Calendario de entradas y salidas.
-6. Prcesamiento de pagos.
-7. Corte de caja.
-8. Reportes de ventas
-9. Generación de recibos
-10. Estádisticas
-11. Noticicaciones y alertas.
+4. Catálogo de clientes
+5. Calendario de pagos.
+6. Calendario de entradas y salidas.
+7. Procesamiento de pagos.
+8. Corte de caja.
+9. Reportes de ventas
+10. Generación de recibos
+11. Estadísticas
+12. Notificaciones y alertas.
